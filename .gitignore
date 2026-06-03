@@ -1,0 +1,38 @@
+# HBAF NG — .gitignore
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.spec
+*.manifest
+*.log
+
+# Virtual environment
+.venv/
+venv/
+env/
+.env
+
+# Project temp files
+.hbaf_uploads/
+hbaf_ng_output*/
+test_out/
+*.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Build output (binary exe is distributed separately)
+HBAF_NG_v3/*.exe

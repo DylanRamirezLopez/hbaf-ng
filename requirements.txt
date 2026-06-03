@@ -1,0 +1,28 @@
+# HBAF NG — Core dependencies (needed to run from source)
+pefile>=2023.2.7
+customtkinter>=5.2.0
+scikit-learn>=1.3.0
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Optional — Web GUI alternative
+fastapi>=0.100.0
+uvicorn>=0.22.0
+websockets>=11.0
+aiohttp>=3.8.0
+
+# Optional — ML enhancements
+torch>=2.0.0
+sentence-transformers>=2.2.0
+faiss-cpu>=1.7.0
+
+# Optional — Advanced analysis
+angr>=9.2.0
+capstone>=5.0.0
+yara-python>=4.3.0
+lief>=0.13.0
+r2pipe>=1.8.0
+frida>=16.0.0
+
+# Optional — Blockchain evidence
+web3>=6.0.0
